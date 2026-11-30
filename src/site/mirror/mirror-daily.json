@@ -1,6 +1,16 @@
 {
   "files": [
     {
+      "date": "2026-11-29",
+      "raw": "---\ndate: 2026-11-29\ngenerated: 22:00\n---\n\n## notes created\n- [[research-design-DIY-bot_worshops-and-focus groups]] \u2014 daily/ \u2014 22:00\n\n## notes edited\n- [[student-focus-group-llm-use]] \u2014 published/ \u2014 22:00\n- [[supervision-291026]] \u2014 daily/ \u2014 22:00\n- [[system-map]] \u2014 published/ \u2014 22:00\n- [[methodology]] \u2014 published/ \u2014 22:00\n\n## sessions\n- thinking / planning \u2014 15:21 \u2192 ?\n- study companion \u2014 15:22 \u2192 ?\n\n## orphans flagged\n- none\n",
+      "parsed": {
+        "notes_created": "- [[research-design-DIY-bot_worshops-and-focus groups]] \u2014 daily/ \u2014 22:00",
+        "notes_edited": "- [[student-focus-group-llm-use]] \u2014 published/ \u2014 22:00\n- [[supervision-291026]] \u2014 daily/ \u2014 22:00\n- [[system-map]] \u2014 published/ \u2014 22:00\n- [[methodology]] \u2014 published/ \u2014 22:00",
+        "sessions": "- thinking / planning \u2014 15:21 \u2192 ?\n- study companion \u2014 15:22 \u2192 ?",
+        "orphans_flagged": "- none"
+      }
+    },
+    {
       "date": "2026-11-28",
       "raw": "---\ndate: 2026-11-28\ngenerated: 22:00\n---\n\n## notes created\n- none\n\n## notes edited\n- none\n\n## sessions\n- none\n\n## orphans flagged\n- none\n",
       "parsed": {
