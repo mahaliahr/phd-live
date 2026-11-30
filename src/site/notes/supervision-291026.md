@@ -25,7 +25,7 @@ research through design
 
 conference rationale  - what kind of feedback? audience and community? make writing align with thesis chapters, so that papers can be useful 
 
-for next meeting: have the plan ready to discuss for the workshops + focus groups - research design
+**for next meeting:** have the plan ready to discuss for the workshops + focus groups - [[research-design-DIY-bot_worshops-and-focus groups]]
 the ethics form can happen async
 
 we discussed the earlier [[project-cci-ual-staff-interviews]] that has been on hiatus for months. The discussion was broadly exploring what addition this makes to the research and if I still need to do / the diy bot workshops might be more useful. So I will continue to have this on hold, potentially it will become clearer what these should look like in time and I can get back to it time. 

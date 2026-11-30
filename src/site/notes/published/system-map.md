@@ -104,4 +104,4 @@ short captures only, fuller thinking lives in [[system-open-questions]].
 
 - [[system-open-questions#supervisor-vs-study-companion]] — what is the meaningful difference in role and interaction mode?
 - [[system-open-questions#liveness-vs-performance]] — is phd-live live, or also performative?
-- [[system-open-questions#what-to-share-publicly]] — what is the pedagogical intent of sharing infrastructure?
+- [[system-open-questions#what to share publicly]] — what is the pedagogical intent of sharing infrastructure?
