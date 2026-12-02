@@ -1,6 +1,16 @@
 {
   "files": [
     {
+      "date": "2026-12-01",
+      "raw": "---\ndate: 2026-12-01\ngenerated: 22:09\n---\n\n## notes created\n- none\n\n## notes edited\n- none\n\n## sessions\n- none\n\n## orphans flagged\n- none\n",
+      "parsed": {
+        "notes_created": "- none",
+        "notes_edited": "- none",
+        "sessions": "- none",
+        "orphans_flagged": "- none"
+      }
+    },
+    {
       "date": "2026-11-30",
       "raw": "---\ndate: 2026-11-30\ngenerated: 22:11\n---\n\n## notes created\n- [[supervision-301126]] \u2014 daily/ \u2014 22:11\n- [[2026-11-30]] \u2014 daily/ \u2014 22:11\n\n## notes edited\n- [[research-design-DIY-bot_worshops-and-focus groups]] \u2014 daily/ \u2014 22:11\n- [[supervision-meetings-record]] \u2014 published/ \u2014 22:11\n\n## sessions\n- none\n\n## orphans flagged\n- none\n",
       "parsed": {
