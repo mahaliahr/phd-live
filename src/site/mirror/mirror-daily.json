@@ -2,12 +2,12 @@
   "files": [
     {
       "date": "2026-12-17",
-      "raw": "---\ndate: 2026-12-17\ngenerated: 00:12\n---\n\n## notes created\n- none\n\n## notes edited\n- [[study-companion-bot]] \u2014 published/ \u2014 00:12\n\n## sessions\n- none\n\n## orphans flagged\n- none\n",
+      "raw": "---\ndate: 2026-12-17\ngenerated: 22:10\n---\n\n## notes created\n- none\n\n## notes edited\n- [[universal-template]] \u2014 _templates/ \u2014 22:10\n- [[study-companion-bot]] \u2014 published/ \u2014 22:10\n\n## sessions\n- none\n\n## orphans flagged\n- [[universal-template]] \u2014 no backlinks\n",
       "parsed": {
         "notes_created": "- none",
-        "notes_edited": "- [[study-companion-bot]] \u2014 published/ \u2014 00:12",
+        "notes_edited": "- [[universal-template]] \u2014 _templates/ \u2014 22:10\n- [[study-companion-bot]] \u2014 published/ \u2014 22:10",
         "sessions": "- none",
-        "orphans_flagged": "- none"
+        "orphans_flagged": "- [[universal-template]] \u2014 no backlinks"
       }
     },
     {
