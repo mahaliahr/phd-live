@@ -8,6 +8,8 @@ updated: 2025-10-20T22:34:14.480Z
 ---
 26-27 academic year
 1 [[supervision-291026]]
+2 [[supervision-301126]]
+
 /// 
 25-26 academic year
 4 [[supervision-110626]]

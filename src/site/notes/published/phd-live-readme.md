@@ -27,7 +27,7 @@ This repo can be used as a starting point for your own process-based research si
 ### Prerequisites
 
 - [Obsidian](https://obsidian.md/) for writing and managing notes
-- [Node.js](https://nodejs.org/) (v18 or above)
+- [Node.js](https://nodejs.org/) (v22)
 - A [Vercel](https://vercel.com/) account for deployment
 - Git
 

@@ -70,11 +70,8 @@ class SessionsJson {
 
   readRawContent(note) {
     const candidates = [
-      note.templateContent,
-      note.template?.inputContent,
       note.rawInput,
-      note.template?.content,
-      note.content,
+      note.template?.inputContent,
     ];
 
     for (const c of candidates) {
@@ -82,11 +79,7 @@ class SessionsJson {
     }
 
     if (note.inputPath) {
-      try {
-        return fs.readFileSync(note.inputPath, "utf8");
-      } catch (e) {
-        // ignore
-      }
+      return fs.readFileSync(note.inputPath, "utf8");
     }
     return "";
   }

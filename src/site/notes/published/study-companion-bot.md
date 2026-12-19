@@ -5,7 +5,7 @@ visibility: public
 tags: []
 type: ""
 ---
- - part of the broader exploration LLM 'bots' [[teaching-and-learning-bots]]
+- part of the broader exploration LLM 'bots' [[teaching-and-learning-bots]]
 - integrates into my personal [[research-infrastructure]]
 
 ---
@@ -19,3 +19,5 @@ initial tests show that local models whilst performing quite well, do not compar
 [[study-companion-prompts]]
 [[bot-evaluation-thinking-partnership]]
 
+other bots: 
+[[project-supervisor-bot|supervisor bot]]

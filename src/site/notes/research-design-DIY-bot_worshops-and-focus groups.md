@@ -14,9 +14,11 @@ After designing for myself and treating my research as the main exploratory site
 2. How does working with LLM-based tools change the practice of research and self-directed learning in creative higher education?
 3. How can experimental and speculative approaches to working with AI move beyond the generic workflows and extractive infrastructures of commercial systems, making space for new kinds of learning and teaching?
 
-more specific questions that these activities will address
+**More specific questions that these activities will address:**
+
+<mark style="background: #FFB8EBA6;">more granularity here is needed</mark>
 - How do CCI students currently use (or choose not to use) generative AI in their studies, and how do they feel about it? *(RQ2)*
-- What happens to students' ideas when they move from imagining a bot to building one with a small local model? What survives, what gets dropped, what changes? *(RQ3)*
+- ~~What happens to students' ideas when they move from imagining a bot to building one with a small local model? What survives, what gets dropped, what changes? *(RQ3)*~~
 - Does a self-built bot become part of how students study over time, or does it get abandoned, and why? *(RQ2)*
 
 #### Methodological Approach
@@ -37,7 +39,7 @@ Two strands. Students can join either or both.
 **Strand 1: general focus groups**
 Open to all CCI students, not attached to the workshop, on how they use generative AI in their studies. Keeps the door open for sceptics and non-users who wouldn't sign up to build a bot.
 
-**Strand 2: DIY bot, two sessions plus follow-up**
+**Strand 2: DIY bot, two sessions plus follow-up (each session 1.5 hours)** 
 - Session 1: speculation, ideation and discussion. Ideas before technology
 - Between sessions: install the software and run the check page at home
 - Session 2: build, with saved checkpoints and short reflection pauses, then a closing reflection
@@ -85,7 +87,7 @@ Data collection is spread across the process, so the findings don't depend on st
 
 Instruments to draft: focus group topic guide, workshop plans for both sessions, observation protocol, check-in questions.
 
-Timeline TBC (spring and summer terms 2027?)
+Timeline TBC (spring and summer terms 2027?) --> Summer Term??
 #### Data + Analysis
 **Data:** focus group transcripts, blueprints, bot checkpoints, observation and facilitator notes, reflection rounds, check-in responses, follow-up conversations, show-and-tell recordings
 

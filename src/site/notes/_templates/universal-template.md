@@ -5,11 +5,17 @@ visibility: public
 tags: []
 type: ""
 ---
-
 <!--
 Quick syntax:
 Session: start:: YYYY-MM-DD HH:MM+ZZ | end:: ... | topic:: ...
 Milestone: - [ ] Thing #milestone @YYYY-MM-DD
+
+TRACKING (#milestone lines only):
+• [ ] planned · [/] active · [x] done
+• @date         → deadline if open, when it happened if done
+• #build        → /build (default /research)
+• #key          → diamond on timeline
+• no date       → open goes to next; done uses daily note date
 
 CORE TYPES:
 • Turn into blog post → add: type: post
