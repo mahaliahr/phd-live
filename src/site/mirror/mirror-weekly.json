@@ -1,18 +1,6 @@
 {
   "files": [
     {
-      "week": "2026-W51",
-      "raw": "---\nweek: 2026-W51\nperiod: 2026-12-11 \u2192 2026-12-17\ngenerated: 00:16\n---\n\n## summary\n- notes created: 0\n- notes edited: 1\n- sessions: 0\n- active days: 1/7\n\n## activity by day\n- fri 11: no activity\n- sat 12: no activity\n- sun 13: no activity\n- mon 14: no activity\n- tue 15: no activity\n- wed 16: no activity\n- thu 17: 1 notes \u00b7 0 sessions\n\n## recurring terms\n- [[teaching-and-learning-bots]] \u2014 1\n- [[research-infrastructure]] \u2014 1\n- [[study-companion-v0]] \u2014 1\n- [[study-companion-v1]] \u2014 1\n- [[study-companion-prompts]] \u2014 1\n- [[bot-evaluation-thinking-partnership]] \u2014 1\n\n## orphans this week\n- none\n\n## synthesis\n\none note was edited, and there was one active day of work recorded.\n\ngrounded in: [[teaching-and-learning-bots]] \u00d71, [[research-infrastructure]] \u00d71, [[study-companion-v0]] \u00d71, 0 orphan notes, 0 notes created, 0 sessions\n\n## generated prompt\nnot enough activity this week to raise a specific question.\n",
-      "parsed": {
-        "summary": "- notes created: 0\n- notes edited: 1\n- sessions: 0\n- active days: 1/7",
-        "activity_by_day": "- fri 11: no activity\n- sat 12: no activity\n- sun 13: no activity\n- mon 14: no activity\n- tue 15: no activity\n- wed 16: no activity\n- thu 17: 1 notes \u00b7 0 sessions",
-        "recurring_terms": "- [[teaching-and-learning-bots]] \u2014 1\n- [[research-infrastructure]] \u2014 1\n- [[study-companion-v0]] \u2014 1\n- [[study-companion-v1]] \u2014 1\n- [[study-companion-prompts]] \u2014 1\n- [[bot-evaluation-thinking-partnership]] \u2014 1",
-        "orphans_this_week": "- none",
-        "synthesis": "one note was edited, and there was one active day of work recorded.\n\ngrounded in: [[teaching-and-learning-bots]] \u00d71, [[research-infrastructure]] \u00d71, [[study-companion-v0]] \u00d71, 0 orphan notes, 0 notes created, 0 sessions",
-        "generated_prompt": "not enough activity this week to raise a specific question."
-      }
-    },
-    {
       "week": "2026-W50",
       "raw": "---\nweek: 2026-W50\nperiod: 2026-12-07 \u2192 2026-12-13\ngenerated: 00:10\n---\n\n## summary\n- notes created: 0\n- notes edited: 0\n- sessions: 0\n- active days: 0/7\n\n## activity by day\n- mon 07: no activity\n- tue 08: no activity\n- wed 09: no activity\n- thu 10: no activity\n- fri 11: no activity\n- sat 12: no activity\n- sun 13: no activity\n\n## recurring terms\n- none\n\n## orphans this week\n- none\n\n## synthesis\n\n[synthesis unavailable]\n\ngrounded in: , 0 orphan notes, 0 notes created, 0 sessions\n\n## generated prompt\n[prompt unavailable]\n",
       "parsed": {
