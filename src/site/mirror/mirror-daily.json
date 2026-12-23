@@ -1,6 +1,16 @@
 {
   "files": [
     {
+      "date": "2026-12-22",
+      "raw": "---\ndate: 2026-12-22\ngenerated: 22:00\n---\n\n## notes created\n- none\n\n## notes edited\n- none\n\n## sessions\n- study companion \u2014 00:12 \u2192 ?\n- study companion \u2014 00:40 \u2192 ?\n- study companion \u2014 00:49 \u2192 ?\n\n## orphans flagged\n- none\n",
+      "parsed": {
+        "notes_created": "- none",
+        "notes_edited": "- none",
+        "sessions": "- study companion \u2014 00:12 \u2192 ?\n- study companion \u2014 00:40 \u2192 ?\n- study companion \u2014 00:49 \u2192 ?",
+        "orphans_flagged": "- none"
+      }
+    },
+    {
       "date": "2026-12-21",
       "raw": "---\ndate: 2026-12-21\ngenerated: 22:00\n---\n\n## notes created\n- none\n\n## notes edited\n- none\n\n## sessions\n- study companion \u2014 20:55 \u2192 ?\n\n## orphans flagged\n- none\n",
       "parsed": {
